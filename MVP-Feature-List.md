@@ -6,12 +6,14 @@
 * Users can't use certain features without logging in.
 
 ## 1. Profile
+### Logged in users can:
 * CREATE more than one user profile on an account (Up to 5.)
 * READ the overall user profiles on one account.
 * UPDATE a user profile on an account.
 * DELETE a user profile on an account.
 
 ## 2. Watchlists
+### Logged in users can:
 * CREATE a named watchlist on a profile.
 * READ a named watchlist on a profile.
 * UPDATE a watchlist.
