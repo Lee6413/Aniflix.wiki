@@ -1,1 +1,1 @@
-N/A
+![DB Schema](https://i.ibb.co/g47bfTc/Aniflix.png)
